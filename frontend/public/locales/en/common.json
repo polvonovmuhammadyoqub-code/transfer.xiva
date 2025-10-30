@@ -1,0 +1,21 @@
+{
+  "welcome": "Welcome to the Transfer Booking Platform",
+  "search": {
+    "placeholder": "Search for transfers...",
+    "button": "Search"
+  },
+  "listings": {
+    "title": "Available Transfers",
+    "noResults": "No transfers found."
+  },
+  "booking": {
+    "title": "Book Your Transfer",
+    "confirm": "Confirm Booking",
+    "cancel": "Cancel"
+  },
+  "footer": {
+    "contact": "Contact Us",
+    "terms": "Terms and Conditions",
+    "privacy": "Privacy Policy"
+  }
+}

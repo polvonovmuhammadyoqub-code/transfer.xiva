@@ -1,0 +1,19 @@
+{
+  "welcome": "Xush kelibsiz",
+  "search": "Qidirish",
+  "book": "Buyurtma berish",
+  "listings": "Ro'yxatlar",
+  "transfer": "Transfer",
+  "details": "Tafsilotlar",
+  "price": "Narx",
+  "currency": "So'm",
+  "pickup_location": "Olish joyi",
+  "dropoff_location": "Tushirish joyi",
+  "date": "Sana",
+  "time": "Vaqt",
+  "confirm": "Tasdiqlash",
+  "cancel": "Bekor qilish",
+  "your_bookings": "Sizning buyurtmalaringiz",
+  "no_bookings": "Hech qanday buyurtma yo'q",
+  "contact_support": "Qo'llab-quvvatlash bilan bog'laning"
+}
